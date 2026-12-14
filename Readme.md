@@ -68,14 +68,25 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 
 | Project | Highlights & Impact | Tech Stack |
 | :--- | :--- | :--- |
-| 🚀 [**eAbhiSoft — Startup Showcase**](https://abitnav.github.io/eAbhiSoft/) | Interactive Material Design 3 + Glassmorphism landing page documenting my 2018–2021 college startup (50+ student network, campus credit flywheel, 50% profitability, and the 2020 GPT-2 → Instabase pivot). ([Source](https://github.com/aBITnav/eAbhiSoft)) | HTML5, CSS3, JS, GitHub Pages |
+| 🚀 [**eAbhiSoft — Startup Showcase & Asset Hub**](https://abitnav.github.io/eAbhiSoft/) | Material Design 3 + Glassmorphism landing page documenting my 2018–2021 college startup (50+ student network, campus credit flywheel, 50% profitability, 2020 GPT-2 → Instabase pivot) and linking all live UI studios. ([Source](https://github.com/aBITnav/eAbhiSoft)) | HTML5, CSS3, JS, GitHub Pages |
 | 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
 | 💻 [**Competitive Programming & Algorithms**](https://github.com/aBITnav/Codeforces) | Curated algorithm implementations and problem solutions across competitive programming platforms. | C++ |
-| 🧮 [**Interactive Scientific Calculator**](https://github.com/aBITnav/scientificCalculator) | Responsive web-based scientific calculator with custom expression parsing. | JavaScript, HTML5, CSS3 |
-| 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Lightweight Chrome extension that displays the exact repository size directly from any GitHub repo page. | JavaScript, Chrome Extension, HTML5, CSS3 |
-| 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Python audio processing tool and package for fusing multiple audio tracks and adjusting tempo and frequency. | Python, Audio Processing |
+| 🧮 [**SciCalc Studio — Engineering Calculator & 2D Grapher**](https://abitnav.github.io/scientificCalculator/) | Zero-`eval()` engineering workbench with multi-function Cartesian/Polar/Parametric HiDPI Canvas grapher, **27 Famous Graphs & Insights**, Matrix/`Ax=b` solver, Complex/Phasor math, Unit Converter, and 32-bit Base-N ALU. ([Source](https://github.com/aBITnav/scientificCalculator) · [llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt)) | JavaScript, HTML5 Canvas, CSS3 |
+| 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Chrome Manifest V3 extension displaying repository size, language, stars, and shallow-clone commands on any GitHub repo page. | JavaScript, Chrome MV3, HTML5, CSS3 |
+| 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Vectorized NumPy/SciPy WAV audio mixing library and CLI with peak normalization, resampling, fades, and multi-track fusion. | Python, NumPy, SciPy |
+
+### ✨ Live UI Design Inventories & Agentic Plug-and-Play Assets (3,040+ Components)
+
+Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canvases**, **4-format export** (HTML+CSS, React/JSX, Web Component, Agentic JSON + Prompt), and machine-readable **`llms.txt` / `catalog.json`** endpoints for AI coding agents:
+
+| Studio | Scale | Live App | Agentic Endpoints & Source |
+| :--- | :---: | :--- | :--- |
+| ⏳ **Loading Studio** | **1,040** Loaders | [**Launch Live ↗**](https://abitnav.github.io/Loading/) | [llms.txt](https://abitnav.github.io/Loading/llms.txt) · [catalog.json](https://abitnav.github.io/Loading/catalog.json) · [Repo](https://github.com/aBITnav/Loading) |
+| 📂 **ADD Studio** *(Animated Dropdowns)* | **1,000** Dropdowns | [**Launch Live ↗**](https://abitnav.github.io/ADD/) | [llms.txt](https://abitnav.github.io/ADD/llms.txt) · [catalog.json](https://abitnav.github.io/ADD/catalog.json) · [Repo](https://github.com/aBITnav/ADD) |
+| 🃏 **Flip Studio** *(3D Flip Cards)* | **1,000** 3D Cards | [**Launch Live ↗**](https://abitnav.github.io/flip/) | [llms.txt](https://abitnav.github.io/flip/llms.txt) · [catalog.json](https://abitnav.github.io/flip/catalog.json) · [Repo](https://github.com/aBITnav/flip) |
+| 📈 **SciCalc Studio** *(Grapher & Famous Curves)* | **27** Famous Graphs | [**Launch Live ↗**](https://abitnav.github.io/scientificCalculator/) | [llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt) · [catalog.json](https://abitnav.github.io/scientificCalculator/catalog.json) · [Repo](https://github.com/aBITnav/scientificCalculator) |
 
 ---
 

@@ -1,79 +1,126 @@
-# Hi there, I'm Abhinav Jha (aBITnav) 👋 <img src="https://thumbs.gfycat.com/BowedExaltedDogwoodtwigborer-max-1mb.gif" width=80>
+<div align="center">
 
-<p align="left">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=abitnav" alt="Codeforces" height="150" />
-  <img src="https://leetcard.jacoblin.cool/abitnav" alt="LeetCode" height="150" />
-</p>
+# Hi, I'm Abhinav Jha (`abitnav` / `abhijha`) 👋
 
-[![Badge](https://cp-logo.vercel.app/codechef/abitnav)](https://www.codechef.com/users/abitnav)
-[![Badge](https://cp-logo.vercel.app/atcoder/abitnav)](https://atcoder.jp/users/abitnav)
+**Software Engineer @ Google Cloud (Mountain View, CA) · Databases & Immutable Storage · Cloud Infrastructure & AI**
 
-Software, AI & Cloud Systems Engineer @ **Google** | Planet-Scale Databases | Enterprise Storage & High Availability | AI & Agent Orchestration
+*IIT (ISM) Dhanbad (B.Tech + M.Tech Dual Degree) · Ex-Instabase · Founder, eAbhiSoft*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
+[![LeetCode](https://img.shields.io/badge/LeetCode-abitnav-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
+[![CodeChef](https://img.shields.io/badge/CodeChef-abitnav-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/abitnav)
+[![AtCoder](https://img.shields.io/badge/AtCoder-abitnav-222222?style=for-the-badge)](https://atcoder.jp/users/abitnav)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I am a systems engineer specializing in the intersection of distributed cloud databases, enterprise storage engines, and AI/LLM orchestration. Currently at Google Cloud, I build resilient, multi-region data protection frameworks and self-healing backup systems for planet-scale databases.
+I'm **Abhinav Jha** (online as **`abitnav`** and at Google as **`abhijha`**), a Software Engineer at **Google Cloud** in Mountain View, California, working at the intersection of **cloud infrastructure, databases, and AI**.
 
-I focus on solving high-stakes cloud infrastructure challenges where security (CMEK), extreme fault tolerance, and massive throughput meet. Additionally, I am a pioneer in agent-assisted engineering, ranking in the top 3% of Google for LLM token usage and leveraging generative AI to build self-optimizing infrastructure.
+In my day-to-day work on **Cloud SQL Data Protection** (and previously **Google Cloud Storage — Backup & Disaster Recovery**), I design and build **immutable storage** and **data protection** systems for managed cloud databases — focusing on backup and restore engines, retention and immutability guarantees, multi-region disaster recovery, and reliable control planes that keep production data safe and recoverable at scale.
 
-- 😄 I like sport programming and developing Software.
-- ⚡ I am Machine learning Enthusiast.
-
-![Badge](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)
+Alongside core storage and database engineering, I work on bringing **AI into cloud operations and engineering workflows** — from intelligent backup and capacity scheduling to agent-assisted development and automation.
 
 ---
 
-## ⚡ Technical Pillars
+## 🧭 Experience & Leadership
+
+- **Google Cloud** — *Software Engineer (4.5+ years · Mountain View, CA & Hyderabad)*
+  - **Cloud SQL Data Protection** & **Google Cloud Storage (Backup & Disaster Recovery):** Building immutable storage vaults, backup/restore pipelines, multi-region DR, and data protection control planes for managed databases.
+- **eAbhiSoft** — *Founder (2018 – 2021)*
+  - Founded and led a **50-developer engineering network** across IIT Dhanbad, IIT Kharagpur, IIT Kanpur, and IIT Delhi, helping early-stage startups ship production web, mobile, and backend products.
+- **IIT (ISM) Dhanbad** — *Teaching Assistant (2021 – 2022)*
+  - Assisted courses in **Advanced Algorithms**, **Databases**, and **Artificial Intelligence**.
+- **Seekify** — *Backend Developer (2022)*
+  - Core team of 3 owning the Spring backend: core APIs, job scheduling, activity dashboards, and user-generated content reporting.
+- **Instabase** — *Software Engineering Intern (2021)*
+  - Built distributed backend infrastructure and NLP/ML models for large-scale unstructured document understanding under strict SLAs.
+
+---
+
+## 🏆 Physics, Academics & Competitive Programming
+
+- 🎓 **Master's Degree at Age 20** — Completed my B.Tech + M.Tech Dual Degree in Computer Science at **IIT (ISM) Dhanbad** early.
+- ⚡ **JEE Physics Top Scorer** — Scored one of the highest marks in JEE Physics.
+- 🏅 **National Physics Olympiad Qualifier** — Qualified for the National Physics Olympiad.
+- 📘 **I.E. Irodov — Fully Solved** — Solved the complete *Problems in General Physics* by I.E. Irodov.
+- 💻 **ICPC & Competitive Programming** — ICPC participant (`ICPCID`), active across LeetCode (800+ solved), Codeforces, CodeChef, and AtCoder.
+
+---
+
+## ⚡ What I Work On
 
 | Domain | Focus Areas | Key Technologies & Concepts |
 | :--- | :--- | :--- |
-| **🗄️ Planet-Scale Databases** | Query optimization, transaction boundaries, relational & non-relational engines. | Spanner, Cloud SQL, SQL Server, Indexing, Query Shifting |
-| **💾 Storage & Availability** | Enterprise-grade data protection, point-in-time recovery (PiTR), high availability SLAs. | High-Throughput Pipelines, Backup/Restore Engines, SLAs (99.9%+) |
-| **🌍 Multi-Region Systems** | Disaster Recovery (DR) replication, cross-region failovers, hybrid fallback strategies. | Cross-Region DR Replicas, Regional Fail-Open Policies, Blast Radius Mitigations |
-| **🤖 AI & Agent Orchestration** | LLM-based system orchestration, automated capacity/backup planning, operational AI. | Gemini API, Agent Frameworks (Jetski), LLM-Assisted Scheduling, NLP |
+| **🗄️ Cloud Databases** | Managed relational & distributed databases, query optimization, transaction boundaries. | Cloud SQL, Spanner, AlloyDB, SQL Server, PostgreSQL |
+| **💾 Immutable Storage & Data Protection** | Immutable backups, retention locks, point-in-time recovery (PiTR), high-availability SLAs. | Immutable Vaults, Backup/Restore Engines, CMEK, High-Throughput Pipelines |
+| **🌍 Multi-Region Reliability** | Disaster Recovery (DR) replication, cross-region failovers, blast-radius mitigation. | Cross-Region DR Replicas, Failover Orchestration, Resilient Control Planes |
+| **🤖 Cloud & AI Workflows** | Applying LLMs to cloud operations, automated backup/capacity planning, developer productivity. | Gemini API, AI Agent Workflows, LLM-Assisted Scheduling, NLP |
 
 ---
 
-## 🛠️ Unified Tech Stack
+## 🌟 Featured Projects & Impact
 
-<img src="https://img.shields.io/badge/node.js%20-%2343853D.svg?&style=for-the-badge&logo=node.js&logoColor=white"/><img src="https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/><img src="https://img.shields.io/badge/html5%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white"/><img src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white"/><img src="https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white"/><img src="https://img.shields.io/badge/c++%20-%2300599C.svg?&style=for-the-badge&logo=c%2B%2B&ogoColor=white"/><img src="https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white"/><img src="https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white"/><img src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=for-the-badge&logo=mongodb&logoColor=white"/>
+| Project | Highlights & Impact | Tech Stack |
+| :--- | :--- | :--- |
+| 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
+| 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
+| 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
+| 💻 [**Competitive Programming & Algorithms**](https://github.com/aBITnav/Codeforces) | Curated algorithm implementations and problem solutions across competitive programming platforms. | C++ |
+| 🧮 [**Interactive Scientific Calculator**](https://github.com/aBITnav/scientificCalculator) | Responsive web-based scientific calculator with custom expression parsing. | JavaScript, HTML5, CSS3 |
+
+---
+
+## 🤖 Applied AI & Engineering Highlights
+
+- **AI-Assisted Backup Scheduling:** Built a Gemini-powered schedule suggester during a Google AI Hackathon that analyzes database load profiles and write patterns to recommend lower-impact, cost-efficient backup windows.
+- **Agent-Assisted Development:** Actively build and adopt AI-assisted engineering workflows, including improving repository structure and documentation so coding agents can reason reliably over large codebases.
+- **Document Understanding & NLP (Instabase):** Designed and deployed NLP/ML models to extract structured information from complex, unstructured documents at scale.
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP" />
+  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
 | Category | Technologies |
 | :--- | :--- |
 | **Core Languages** | C++, Java, Go, Python, SQL, Bash |
-| **Databases & Engines** | Google Spanner, Cloud SQL, AlloyDB, SQL Server, PostgreSQL, Redis |
-| **Cloud & Architecture** | Google Cloud Platform (GCP), AWS, System Design, Scalable Control Planes, IAM, VPC-SC |
-| **AI & Automation** | Gemini API, LLM Agents (Antigravity), NLP, Computer Vision (OpenCV) |
-| **Tools & Infrastructure** | Git, Docker, Kubernetes, Terraform, gcloud, Jupyter, Pandas |
+| **Databases & Storage** | Cloud SQL, Google Spanner, AlloyDB, SQL Server, PostgreSQL, Redis, Immutable Backup Vaults |
+| **Cloud & Architecture** | Google Cloud Platform (GCP), AWS, Distributed Systems, Control Planes, IAM, CMEK, VPC-SC |
+| **AI & Automation** | Gemini API, LLM Agents, NLP, Computer Vision (OpenCV) |
+| **Tools & Infrastructure** | Git, Docker, Kubernetes, Terraform, gcloud, Spring, Django, Jupyter, Pandas |
 
 ---
 
-## 🤖 AI Engineering & Developer Productivity
-
-- **AI-Powered Backup Optimization:** Won an internal Google AI Hackathon by designing and implementing Schedule Suggester, an intelligent agent powered by Gemini Pro. The tool analyzes database load profiles and transaction write-patterns to automatically propose cost-efficient, low-traffic backup windows.
-- **AI-Assisted Engineering Pioneer:** Positioned in the top 10% of Google for AI/LLM integration. Championed codebase readiness for AI tools by refactoring documentation across internal repositories to improve automated code synthesis.
-- **NLP & Document Understanding (Instabase):** Designed and deployed NLP and machine learning models to extract key features and structures from complex, unstructured documents with strict SLA guarantees.
-
----
-
-## 📂 Featured Open-Source Projects
-
-| Project | Core Concept | Tech Stack |
-| :--- | :--- | :--- |
-| 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Python data science model for real-time cab pooling and fleet routing optimizations. | Python, Pandas, Jupyter |
-| 🛡️ [**DevSena Road Safety**](https://github.com/hackabit19/DevSena) | Computer vision and ML pipeline for instant road accident detection and emergency routing. | Python, OpenCV, ML |
-| 💻 [**Algorithmic Engine**](https://github.com/aBITnav/Codeforces) | Solutions and optimized implementations tracking competitive programming modules. | C++ |
-| 🧮 [**Interactive Scientific Calculator**](https://github.com/aBITnav/scientificCalculator) | Responsive, state-managed web calculator with custom mathematical parse engines. | JavaScript, HTML5, CSS3 |
-
----
-
-## 📊 GitHub Performance Metrics
+## 📊 Competitive Programming & GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aBITnav&show_icons=true&theme=radical" alt="Abhinav's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aBITnav&layout=compact&theme=radical" alt="Top Languages" height="150" />
+  <a href="https://leetcode.com/u/abitnav/">
+    <img src="https://leetcard.jacoblin.cool/abitnav?theme=dark&animation=false" alt="LeetCode Stats — abitnav" height="165" />
+  </a>
+  <a href="https://codeforces.com/profile/abitnav">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=abitnav" alt="Codeforces Stats — abitnav" height="165" />
+  </a>
+</p>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=aBITnav&show_icons=true&theme=radical" alt="Abhinav Jha (aBITnav) GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aBITnav&layout=compact&theme=radical" alt="Abhinav Jha (aBITnav) Top Languages" height="150" />
 </p>
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=abitnav.abitnav)
@@ -82,8 +129,8 @@ I focus on solving high-stakes cloud infrastructure challenges where security (C
 
 ## 📫 Let's Connect
 
-<div class="LI-profile-badge"  data-version="v1" data-size="large" data-locale="en_US" data-type="vertical" data-theme="light" data-vanity="abitnav"><a class="LI-simple-link" href='https://in.linkedin.com/in/abitnav?trk=profile-badge'>Abhinav Jha</a></div>
+Looking for **Abhinav Jha**, **`abitnav`**, or **`abhijha`**? You're in the right place — happy to connect on distributed systems, databases, cloud + AI, or career journeys.
 
 - **LinkedIn:** [linkedin.com/in/abitnav](https://www.linkedin.com/in/abitnav)
-- **GitHub:** [@aBITnav](https://github.com/aBITnav)
+- **GitHub:** [@aBITnav](https://github.com/aBITnav) (`abitnav` / `abhijha`)
 - **Email:** [abhinav98jha@gmail.com](mailto:abhinav98jha@gmail.com)

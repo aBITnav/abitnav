@@ -15,6 +15,9 @@
 [![AtCoder](https://img.shields.io/badge/AtCoder-184_Solved-222222?style=for-the-badge)](https://atcoder.jp/users/abitnav)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
 
+[![AI Visual Lab](https://img.shields.io/badge/🧠_AI_Visual_Lab-Live_WebGL_Demo-58c4dd?style=for-the-badge&logo=githubpages&logoColor=050810)](https://abitnav.github.io/ai-visual-lab/)
+[![3D Physics Lab](https://img.shields.io/badge/🌌_3D_Physics_Lab-Live_+_Top_100_Irodov-f0c419?style=for-the-badge&logo=githubpages&logoColor=050810)](https://abitnav.github.io/physics-sim/)
+
 </div>
 
 ---
@@ -50,7 +53,7 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 - 🎓 **Master's Degree at Age 20** — Completed my B.Tech + M.Tech Dual Degree in Computer Science at **IIT (ISM) Dhanbad** early.
 - ⚡ **JEE Physics Top Scorer** — Scored one of the highest marks in JEE Physics.
 - 🏅 **National Physics Olympiad Qualifier** — Qualified for the National Physics Olympiad.
-- 📘 **I.E. Irodov — Fully Solved** — Solved the complete *Problems in General Physics* by I.E. Irodov.
+- 📘 **I.E. Irodov — Fully Solved** — Solved the complete *Problems in General Physics* by I.E. Irodov (curated into my interactive [**Top 100 Irodov Solutions & Animated Visualizers**](https://abitnav.github.io/physics-sim/#irodov-1)).
 - 💻 **ICPC & Competitive Programming (2,340+ Solved Across 6 Judges)** — ICPC participant (`ICPCID`) with **915 Codeforces** (max problem rating 2200), **804 LeetCode** (211E / 508M / 85H), **319 HackerRank** (6★ Problem Solving, 5★ C++ & Stats), **184 AtCoder**, **86 HackerEarth**, and **CodeChef** — archived with exact historical timestamps in [`competitive-programming`](https://github.com/aBITnav/competitive-programming) using my [`cp-sync`](https://github.com/aBITnav/cp-sync) engine.
 
 ---
@@ -68,15 +71,26 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 
 ## 🌟 Featured Projects & Open-Source Tools
 
-### ☁️ Google Cloud SQL Open-Source Ecosystem *(Active Builds)*
+### ☁️ Google Cloud SQL Open-Source Ecosystem *(4 Active Projects)*
 
-Building open-source developer tooling, native connectors, and agent-ready serverless gateways for **Google Cloud SQL** (strictly on public Cloud SQL APIs):
+Building enterprise single-binary developer tooling, multi-TB migration & data engines, native connectors, and agent-ready serverless gateways for **Google Cloud SQL** (strictly on public Cloud SQL APIs):
 
 | Project | Highlights & Architecture | Tech Stack |
 | :--- | :--- | :--- |
 | 🛠️ [**`csql`** — Enterprise Cloud SQL CLI & Observability Suite](https://github.com/aBITnav/csql) | Single-binary Go CLI embedding `cloud-sql-go-connector` (mTLS 1.3 + IAM AuthN) with 16 commands: zero-config `psql`/`mysql`/GUI launchers, live internal DB observability (`stat`/`top`/`schema`), 9-point `csql doctor`, offline `csql emulator`, read-replica proxy + Prometheus `/metrics`, and **backup/PITR-verified CI migration guards** (`csql run --verify-backup`). | Go, Cloud SQL, mTLS 1.3, pgx/MySQL, Prometheus |
+| 🚚 [**`csql-data`** — Multi-TB Cloud SQL Data Engine & Migration Platform](https://github.com/aBITnav/csql-data) | Single-binary Go platform (`v1.0.0`, 16 commands) with embedded mTLS 1.3 + IAM connector, native PG `COPY FROM STDIN`, GCS (`gs://`) resumable streaming, Apache Parquet I/O, **MySQL/SQL Server → PostgreSQL/AlloyDB/Spanner-PG** schema & PL/pgSQL routine transpilation, incremental CDC `sync`, shadow query `replay`, SHA-256 `verify --deep --repair`, PII-masked `subset`, and traffic-shaped OLTP `load` benchmarks. | Go, Cloud SQL, GCS, Parquet, PG/MySQL/SQL Server |
 | 🦀 [**`cloud-sql-rust-connector`** — Native Async Rust Connector](https://github.com/aBITnav/cloud-sql-rust-connector) | Sidecar-free, memory-safe async Rust mTLS 1.3 & Automatic IAM Auth connector (zero OpenSSL) with 3 workspace crates (`cloud-sql-connector`, `cloud-sql-tokio-postgres` + `deadpool`, and `cloud-sql-sqlx`) featuring Background & Lazy certificate refresh for Cloud Run/GKE. | Rust, Tokio, rustls, tokio-postgres, sqlx |
 | 🌐 [**`cloudsql-edge`** — Serverless Data API, Edge Drivers & MCP Server](https://github.com/aBITnav/cloudsql-edge) | Regional Go Cloud Run gateway + zero-Node TypeScript Edge SDKs (`@cloudsql/edge`, `@cloudsql/drizzle`, `@cloudsql/prisma-adapter`) + **native Streamable HTTP MCP server for AI agents**, with HS256 JWT / Google OIDC auth, auto read-replica splitting, WebSocket wire tunnel, and a lexical SQL guardrail engine. | Go, TypeScript, Cloud Run, Drizzle/Prisma, MCP |
+
+### 🌌 Interactive 3Blue1Brown-Style Visual AI & Physics Labs *(Live WebGL + 3D)*
+
+Zero-dependency interactive laboratories inspired by **3Blue1Brown**, **H.C. Verma**, and **I.E. Irodov**, running at 60 FPS live on GitHub Pages:
+
+| Interactive Lab | Highlights & Visual Engines | Live App & Source |
+| :--- | :--- | :--- |
+| 🧠 [**`ai-visual-lab`** — AI Architectures, WebGL Shaders & Scaling Lab](https://github.com/aBITnav/ai-visual-lab) | **14 live simulations across 4 AI generations**: Regression, DNN/ResNet, CNN, RNN/LSTM → **Attention Is All You Need** (Q/K/V multi-head arcs + heatmap + $\sqrt{d_k}$ toggle), 3D RoPE, KV-Cache (MHA→GQA→DeepSeek MLA) → **FlashAttention (HBM vs. SRAM)**, **Sparse MoE**, **Mamba SSM**, 3D LoRA → **Diffusion & Flow Matching**, **RLHF/DPO/GRPO**, and **Test-Time Reasoning** — plus **4 GPU WebGL shaders**, **Multi-Generation Scaling Graphs** (Compute 1998–2026, Chinchilla, Context 128→2M, ~100× Cost Collapse), Evolution Map & AI Quiz Arena. | [**Launch Live ↗**](https://abitnav.github.io/ai-visual-lab/) · [Source](https://github.com/aBITnav/ai-visual-lab) |
+| ⚛️ [**`physics-sim`** — 3D & WebGL Physics Lab + Top 100 Irodov](https://github.com/aBITnav/physics-sim) | **5 GPU WebGL GLSL Shaders** (Raymarched 3D Quantum Hydrogen Orbitals $|\psi_{n,l,m}|^2$, Schwarzschild Black Hole Lensing & Einstein Ring, Multi-Slit/Mach Wavefield, E-Field Contours, Magnus Fluid Flow) · **6 RK4 Chaos & Nonlinear Sims** (Double Pendulum Lyapunov, 3-Body Figure-8 Choreography, Coupled Normal Modes + Live FFT, Relativistic $\vec{E}\times\vec{B}$, Brachistochrone/Tautochrone, Duffing Poincaré Attractor) · **Top 100 I.E. Irodov Solutions + Animated Visualizers** · **32-Question H.C. Verma Quiz Arena** · **All 26 Class 11 & 12 3D Chapters** with H.C. Verma guides. | [**Launch Live ↗**](https://abitnav.github.io/physics-sim/) · [Source](https://github.com/aBITnav/physics-sim) |
+| 🧮 [**`SciCalc Studio`** — Engineering Calculator & 2D Grapher](https://github.com/aBITnav/scientificCalculator) | Zero-`eval()` engineering workbench with multi-function Cartesian/Polar/Parametric HiDPI Canvas grapher, **27 Famous Physics/AI/Signal Curves**, Matrix/`Ax=b` solver, Complex/Phasor math, Unit Converter, and 32-bit Base-N ALU. | [**Launch Live ↗**](https://abitnav.github.io/scientificCalculator/) · [Source](https://github.com/aBITnav/scientificCalculator) |
 
 ### 🏆 Competitive Programming & Visual Algorithms Ecosystem
 
@@ -94,7 +108,6 @@ Building open-source developer tooling, native connectors, and agent-ready serve
 | 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
-| 🧮 [**SciCalc Studio — Engineering Calculator & 2D Grapher**](https://abitnav.github.io/scientificCalculator/) | Zero-`eval()` engineering workbench with multi-function Cartesian/Polar/Parametric HiDPI Canvas grapher, **27 Famous Graphs & Insights**, Matrix/`Ax=b` solver, Complex/Phasor math, Unit Converter, and 32-bit Base-N ALU. ([Source](https://github.com/aBITnav/scientificCalculator) · [llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt)) | JavaScript, HTML5 Canvas, CSS3 |
 | 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Chrome Manifest V3 extension displaying repository size, language, stars, and shallow-clone commands on any GitHub repo page. | JavaScript, Chrome MV3, HTML5, CSS3 |
 | 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Vectorized NumPy/SciPy WAV audio mixing library and CLI with peak normalization, resampling, fades, and multi-track fusion. | Python, NumPy, SciPy |
 
@@ -140,7 +153,7 @@ Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canva
 | **Core Languages** | C++, Go, Rust, Java, Python, TypeScript, SQL, Bash |
 | **Databases & Storage** | Cloud SQL, Google Spanner, AlloyDB, SQL Server, PostgreSQL, MySQL, Redis, Immutable Backup Vaults |
 | **Cloud & Architecture** | Google Cloud Platform (GCP), Cloud Run, mTLS 1.3, IAM AuthN, Distributed Systems, Control Planes, CMEK, VPC-SC |
-| **AI & Automation** | Gemini API, MCP Servers (Streamable HTTP), LLM Agents, NLP, Computer Vision (OpenCV) |
+| **AI & Visual Computing** | Gemini API, MCP Servers (Streamable HTTP), LLM Agents, WebGL / GLSL Shaders, HTML5 Canvas 3D, NLP, OpenCV |
 | **Tools & Infrastructure** | Git, Docker, Kubernetes, Terraform, gcloud, Spring, Django, Jupyter, Pandas |
 
 ---

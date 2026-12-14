@@ -7,10 +7,12 @@
 *IIT (ISM) Dhanbad (B.Tech + M.Tech Dual Degree) · Ex-Instabase · Founder, [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/)*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
-[![LeetCode](https://img.shields.io/badge/LeetCode-abitnav-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
+[![LeetCode](https://img.shields.io/badge/LeetCode-804_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-915_Solved-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
+[![HackerRank](https://img.shields.io/badge/HackerRank-6★_Problem_Solving-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/aBITnav)
+[![HackerEarth](https://img.shields.io/badge/HackerEarth-abitnav-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white)](https://www.hackerearth.com/@abitnav/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-abitnav-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/abitnav)
-[![AtCoder](https://img.shields.io/badge/AtCoder-abitnav-222222?style=for-the-badge)](https://atcoder.jp/users/abitnav)
+[![AtCoder](https://img.shields.io/badge/AtCoder-184_Solved-222222?style=for-the-badge)](https://atcoder.jp/users/abitnav)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
 
 </div>
@@ -49,7 +51,7 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 - ⚡ **JEE Physics Top Scorer** — Scored one of the highest marks in JEE Physics.
 - 🏅 **National Physics Olympiad Qualifier** — Qualified for the National Physics Olympiad.
 - 📘 **I.E. Irodov — Fully Solved** — Solved the complete *Problems in General Physics* by I.E. Irodov.
-- 💻 **ICPC & Competitive Programming** — ICPC participant (`ICPCID`), active across LeetCode (800+ solved), Codeforces, CodeChef, and AtCoder.
+- 💻 **ICPC & Competitive Programming (2,340+ Solved Across 6 Judges)** — ICPC participant (`ICPCID`) with **915 Codeforces** (max problem rating 2200), **804 LeetCode** (211E / 508M / 85H), **319 HackerRank** (6★ Problem Solving, 5★ C++ & Stats), **184 AtCoder**, **86 HackerEarth**, and **CodeChef** — archived with exact historical timestamps in [`competitive-programming`](https://github.com/aBITnav/competitive-programming) using my [`cp-sync`](https://github.com/aBITnav/cp-sync) engine.
 
 ---
 
@@ -72,7 +74,9 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 | 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
-| 💻 [**Competitive Programming & Algorithms**](https://github.com/aBITnav/Codeforces) | Curated algorithm implementations and problem solutions across competitive programming platforms. | C++ |
+| 🔄 [**`cp-sync` — 6-Platform CP Extractor & Agentic Workflow**](https://github.com/aBITnav/cp-sync) | Zero-dependency Python CLI & agentic workflow (`AGENTS.md`, `llms.txt`) that extracts accepted solutions across **Codeforces, LeetCode, HackerRank, AtCoder, HackerEarth & CodeChef** with exact Git timestamp backdating, 429 exponential backoff, and self-hosted SVG stats. | Python, GraphQL, REST, Git, Agentic |
+| 💻 [**Competitive Programming Archive (2,340+ Solved)**](https://github.com/aBITnav/competitive-programming) | Unified, historically backdated multi-platform archive across 6 online judges with a self-hosted dark-mode SVG stats dashboard — powered by [`cp-sync`](https://github.com/aBITnav/cp-sync). | C++17, Python, SQL, JS |
+| 📚 [**Visual Algorithms Handbook (17 Animated GIFs)**](https://github.com/aBITnav/Algorithms) | Modern C++17 implementations of Segment Trees, Fenwick Trees (1D/2D), Binary Lifting, LCA, Bellman-Ford, Floyd-Warshall, KMP, Held-Karp TSP & more—each paired with a custom dark-mode animated GIF walkthrough, complexity trade-offs, and smoke tests. | C++17, Python (Pillow), CI |
 | 🧮 [**SciCalc Studio — Engineering Calculator & 2D Grapher**](https://abitnav.github.io/scientificCalculator/) | Zero-`eval()` engineering workbench with multi-function Cartesian/Polar/Parametric HiDPI Canvas grapher, **27 Famous Graphs & Insights**, Matrix/`Ax=b` solver, Complex/Phasor math, Unit Converter, and 32-bit Base-N ALU. ([Source](https://github.com/aBITnav/scientificCalculator) · [llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt)) | JavaScript, HTML5 Canvas, CSS3 |
 | 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Chrome Manifest V3 extension displaying repository size, language, stars, and shallow-clone commands on any GitHub repo page. | JavaScript, Chrome MV3, HTML5, CSS3 |
 | 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Vectorized NumPy/SciPy WAV audio mixing library and CLI with peak normalization, resampling, fades, and multi-track fusion. | Python, NumPy, SciPy |
@@ -125,6 +129,12 @@ Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canva
 ## 📊 Competitive Programming & GitHub Stats
 
 <p align="left">
+  <a href="https://github.com/aBITnav/competitive-programming">
+    <img src="https://raw.githubusercontent.com/aBITnav/competitive-programming/master/assets/cp_stats.svg" alt="6-Platform Competitive Programming Archive — abitnav" width="700" />
+  </a>
+</p>
+
+<p align="left">
   <a href="https://leetcode.com/u/abitnav/">
     <img src="https://leetcard.jacoblin.cool/abitnav?theme=dark&animation=false" alt="LeetCode Stats — abitnav" height="165" />
   </a>
@@ -148,6 +158,12 @@ Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canva
   </a>
   <a href="https://codeforces.com/profile/abitnav">
     <img src="https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Profile — abitnav" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/aBITnav">
+    <img src="https://img.shields.io/badge/HackerRank-6★_aBITnav-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank Profile — aBITnav" />
+  </a>
+  <a href="https://www.hackerearth.com/@abitnav/">
+    <img src="https://img.shields.io/badge/HackerEarth-abitnav-2C3454?style=flat-square&logo=hackerearth&logoColor=white" alt="HackerEarth Profile — abitnav" />
   </a>
   <a href="https://github.com/aBITnav?tab=followers">
     <img src="https://img.shields.io/github/followers/aBITnav?label=GitHub%20Followers&style=flat-square&logo=github" alt="GitHub Followers — aBITnav" />

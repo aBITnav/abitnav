@@ -66,7 +66,27 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 
 ---
 
-## 🌟 Featured Projects & Impact
+## 🌟 Featured Projects & Open-Source Tools
+
+### ☁️ Google Cloud SQL Open-Source Ecosystem *(Active Builds)*
+
+Building open-source developer tooling, native connectors, and agent-ready serverless gateways for **Google Cloud SQL** (strictly on public Cloud SQL APIs):
+
+| Project | Highlights & Architecture | Tech Stack |
+| :--- | :--- | :--- |
+| 🛠️ [**`csql`** — Enterprise Cloud SQL CLI & Observability Suite](https://github.com/aBITnav/csql) | Single-binary Go CLI embedding `cloud-sql-go-connector` (mTLS 1.3 + IAM AuthN) with 16 commands: zero-config `psql`/`mysql`/GUI launchers, live internal DB observability (`stat`/`top`/`schema`), 9-point `csql doctor`, offline `csql emulator`, read-replica proxy + Prometheus `/metrics`, and **backup/PITR-verified CI migration guards** (`csql run --verify-backup`). | Go, Cloud SQL, mTLS 1.3, pgx/MySQL, Prometheus |
+| 🦀 [**`cloud-sql-rust-connector`** — Native Async Rust Connector](https://github.com/aBITnav/cloud-sql-rust-connector) | Sidecar-free, memory-safe async Rust mTLS 1.3 & Automatic IAM Auth connector (zero OpenSSL) with 3 workspace crates (`cloud-sql-connector`, `cloud-sql-tokio-postgres` + `deadpool`, and `cloud-sql-sqlx`) featuring Background & Lazy certificate refresh for Cloud Run/GKE. | Rust, Tokio, rustls, tokio-postgres, sqlx |
+| 🌐 [**`cloudsql-edge`** — Serverless Data API, Edge Drivers & MCP Server](https://github.com/aBITnav/cloudsql-edge) | Regional Go Cloud Run gateway + zero-Node TypeScript Edge SDKs (`@cloudsql/edge`, `@cloudsql/drizzle`, `@cloudsql/prisma-adapter`) + **native Streamable HTTP MCP server for AI agents**, with HS256 JWT / Google OIDC auth, auto read-replica splitting, WebSocket wire tunnel, and a lexical SQL guardrail engine. | Go, TypeScript, Cloud Run, Drizzle/Prisma, MCP |
+
+### 🏆 Competitive Programming & Visual Algorithms Ecosystem
+
+| Project | Highlights & Impact | Tech Stack |
+| :--- | :--- | :--- |
+| 🔄 [**`cp-sync`** — 6-Platform CP Extractor & Agentic Workflow](https://github.com/aBITnav/cp-sync) | Zero-dependency Python CLI & agentic workflow (`AGENTS.md`, `llms.txt`) extracting accepted solutions across **Codeforces, LeetCode, HackerRank, AtCoder, HackerEarth & CodeChef** with exact Git timestamp backdating, HTTP 429 exponential backoff, and self-hosted SVG stats. | Python, GraphQL, REST, Git, Agentic |
+| 💻 [**Competitive Programming Archive** (2,346 Solved)](https://github.com/aBITnav/competitive-programming) | Unified, historically backdated archive across **6 online judges** (Codeforces 915 · LeetCode 804 · HackerRank 319 · AtCoder 184 · HackerEarth 86 · CodeChef) preserving exact original submission dates — powered by [`cp-sync`](https://github.com/aBITnav/cp-sync). | C++17, Python, SQL, JS |
+| 📚 [**Visual Algorithms Handbook** (17 Animated GIFs)](https://github.com/aBITnav/Algorithms) | Modern C++17 implementations of Segment Trees, Fenwick Trees (1D/2D), Binary Lifting, LCA, Bellman-Ford, Floyd-Warshall, KMP, Held-Karp TSP & more—each paired with a custom dark-mode animated GIF walkthrough, complexity trade-offs, and smoke tests. | C++17, Python (Pillow), CI |
+
+### 🚀 Startup, Applied AI & Developer Tools
 
 | Project | Highlights & Impact | Tech Stack |
 | :--- | :--- | :--- |
@@ -74,9 +94,6 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 | 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
-| 🔄 [**`cp-sync` — 6-Platform CP Extractor & Agentic Workflow**](https://github.com/aBITnav/cp-sync) | Zero-dependency Python CLI & agentic workflow (`AGENTS.md`, `llms.txt`) that extracts accepted solutions across **Codeforces, LeetCode, HackerRank, AtCoder, HackerEarth & CodeChef** with exact Git timestamp backdating, 429 exponential backoff, and self-hosted SVG stats. | Python, GraphQL, REST, Git, Agentic |
-| 💻 [**Competitive Programming Archive (2,340+ Solved)**](https://github.com/aBITnav/competitive-programming) | Unified, historically backdated multi-platform archive across 6 online judges with a self-hosted dark-mode SVG stats dashboard — powered by [`cp-sync`](https://github.com/aBITnav/cp-sync). | C++17, Python, SQL, JS |
-| 📚 [**Visual Algorithms Handbook (17 Animated GIFs)**](https://github.com/aBITnav/Algorithms) | Modern C++17 implementations of Segment Trees, Fenwick Trees (1D/2D), Binary Lifting, LCA, Bellman-Ford, Floyd-Warshall, KMP, Held-Karp TSP & more—each paired with a custom dark-mode animated GIF walkthrough, complexity trade-offs, and smoke tests. | C++17, Python (Pillow), CI |
 | 🧮 [**SciCalc Studio — Engineering Calculator & 2D Grapher**](https://abitnav.github.io/scientificCalculator/) | Zero-`eval()` engineering workbench with multi-function Cartesian/Polar/Parametric HiDPI Canvas grapher, **27 Famous Graphs & Insights**, Matrix/`Ax=b` solver, Complex/Phasor math, Unit Converter, and 32-bit Base-N ALU. ([Source](https://github.com/aBITnav/scientificCalculator) · [llms.txt](https://abitnav.github.io/scientificCalculator/llms.txt)) | JavaScript, HTML5 Canvas, CSS3 |
 | 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Chrome Manifest V3 extension displaying repository size, language, stars, and shallow-clone commands on any GitHub repo page. | JavaScript, Chrome MV3, HTML5, CSS3 |
 | 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Vectorized NumPy/SciPy WAV audio mixing library and CLI with peak normalization, resampling, fades, and multi-track fusion. | Python, NumPy, SciPy |
@@ -108,7 +125,9 @@ Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canva
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/typescript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP" />
@@ -118,10 +137,10 @@ Every studio below runs live on **GitHub Pages** with **Drag & Drop Studio Canva
 
 | Category | Technologies |
 | :--- | :--- |
-| **Core Languages** | C++, Java, Go, Python, SQL, Bash |
-| **Databases & Storage** | Cloud SQL, Google Spanner, AlloyDB, SQL Server, PostgreSQL, Redis, Immutable Backup Vaults |
-| **Cloud & Architecture** | Google Cloud Platform (GCP), AWS, Distributed Systems, Control Planes, IAM, CMEK, VPC-SC |
-| **AI & Automation** | Gemini API, LLM Agents, NLP, Computer Vision (OpenCV) |
+| **Core Languages** | C++, Go, Rust, Java, Python, TypeScript, SQL, Bash |
+| **Databases & Storage** | Cloud SQL, Google Spanner, AlloyDB, SQL Server, PostgreSQL, MySQL, Redis, Immutable Backup Vaults |
+| **Cloud & Architecture** | Google Cloud Platform (GCP), Cloud Run, mTLS 1.3, IAM AuthN, Distributed Systems, Control Planes, CMEK, VPC-SC |
+| **AI & Automation** | Gemini API, MCP Servers (Streamable HTTP), LLM Agents, NLP, Computer Vision (OpenCV) |
 | **Tools & Infrastructure** | Git, Docker, Kubernetes, Terraform, gcloud, Spring, Django, Jupyter, Pandas |
 
 ---

@@ -74,6 +74,8 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
 | 💻 [**Competitive Programming & Algorithms**](https://github.com/aBITnav/Codeforces) | Curated algorithm implementations and problem solutions across competitive programming platforms. | C++ |
 | 🧮 [**Interactive Scientific Calculator**](https://github.com/aBITnav/scientificCalculator) | Responsive web-based scientific calculator with custom expression parsing. | JavaScript, HTML5, CSS3 |
+| 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Lightweight Chrome extension that displays the exact repository size directly from any GitHub repo page. | JavaScript, Chrome Extension, HTML5, CSS3 |
+| 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Python audio processing tool and package for fusing multiple audio tracks and adjusting tempo and frequency. | Python, Audio Processing |
 
 ---
 
@@ -121,8 +123,27 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aBITnav&show_icons=true&theme=radical" alt="Abhinav Jha (aBITnav) GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aBITnav&layout=compact&theme=radical" alt="Abhinav Jha (aBITnav) Top Languages" height="150" />
+  <a href="https://github.com/aBITnav">
+    <img src="https://github-readme-stats.vercel.app/api?username=aBITnav&show_icons=true&theme=radical" alt="Abhinav Jha (aBITnav) GitHub Stats" height="150" />
+  </a>
+  <a href="https://github.com/aBITnav?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aBITnav&layout=compact&theme=radical" alt="Abhinav Jha (aBITnav) Top Languages" height="150" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://leetcode.com/u/abitnav/">
+    <img src="https://img.shields.io/badge/LeetCode-abitnav-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode Profile — abitnav" />
+  </a>
+  <a href="https://codeforces.com/profile/abitnav">
+    <img src="https://img.shields.io/badge/Codeforces-abitnav-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Profile — abitnav" />
+  </a>
+  <a href="https://github.com/aBITnav?tab=followers">
+    <img src="https://img.shields.io/github/followers/aBITnav?label=GitHub%20Followers&style=flat-square&logo=github" alt="GitHub Followers — aBITnav" />
+  </a>
+  <a href="https://github.com/aBITnav?tab=repositories">
+    <img src="https://img.shields.io/github/stars/aBITnav?label=GitHub%20Stars&style=flat-square&logo=github" alt="GitHub Stars — aBITnav" />
+  </a>
 </p>
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=abitnav.abitnav)

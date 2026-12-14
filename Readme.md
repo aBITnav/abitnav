@@ -18,6 +18,7 @@
 [![AI Visual Lab](https://img.shields.io/badge/🧠_AI_Visual_Lab-Live_WebGL_Demo-58c4dd?style=for-the-badge&logo=githubpages&logoColor=050810)](https://abitnav.github.io/ai-visual-lab/)
 [![3D Physics Lab](https://img.shields.io/badge/⚛️_3D_Physics_Lab-Live_+_Top_100_Irodov-f0c419?style=for-the-badge&logo=githubpages&logoColor=050810)](https://abitnav.github.io/physics-sim/)
 [![Cosmos Space Sim](https://img.shields.io/badge/🌌_Cosmos_Space_Sim-Live_3D_Universe-b388eb?style=for-the-badge&logo=githubpages&logoColor=050810)](https://abitnav.github.io/cosmos-sim/)
+[![DjPython Audio AI](https://img.shields.io/badge/🎵_DjPython_v2.0-Audio_AI_&_Forensics-fc6255?style=for-the-badge&logo=githubpages&logoColor=white)](https://abitnav.github.io/DjPython/)
 
 </div>
 
@@ -111,7 +112,7 @@ Zero-dependency interactive laboratories inspired by **3Blue1Brown**, **H.C. Ver
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |
 | 📦 [**GitSize — GitHub Repo Size Extension**](https://github.com/aBITnav/GitSize) | Chrome Manifest V3 extension displaying repository size, language, stars, and shallow-clone commands on any GitHub repo page. | JavaScript, Chrome MV3, HTML5, CSS3 |
-| 🎵 [**DjPython — Audio Processing & Fusion**](https://github.com/aBITnav/DjPython) | Vectorized NumPy/SciPy WAV audio mixing library and CLI with peak normalization, resampling, fades, and multi-track fusion. | Python, NumPy, SciPy |
+| 🎵 [**`DjPython` v2.0 — AI-First Audio Intelligence, Forensics & MCP Toolkit**](https://github.com/aBITnav/DjPython) | Zero-dependency Python audio AI & forensics toolkit + **Live Client-Side WebAudio Studio**: 128-dim L2 acoustic embeddings & persistent cosine vector search, Shazam-style constellation fingerprinting, **5-pillar audio forensics** (splice/noise-floor discontinuity timestamps, lossy codec brick-wall cutoff, digital zero-runs, 50/60 Hz ENF mains-hum continuity, clipping/DC audit), Gemini multimodal audio understanding, and a native **stdio MCP server** (`djpython mcp`). ([**Launch Studio ↗**](https://abitnav.github.io/DjPython/)) | Python, DSP/FFT, Gemini API, MCP, WebAudio |
 
 ### ✨ Live UI Design Inventories & Agentic Plug-and-Play Assets (3,040+ Components)
 

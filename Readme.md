@@ -4,7 +4,7 @@
 
 **Software Engineer @ Google Cloud (Mountain View, CA) · Databases & Immutable Storage · Cloud Infrastructure & AI**
 
-*IIT (ISM) Dhanbad (B.Tech + M.Tech Dual Degree) · Ex-Instabase · Founder, eAbhiSoft*
+*IIT (ISM) Dhanbad (B.Tech + M.Tech Dual Degree) · Ex-Instabase · Founder, [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/)*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
 [![LeetCode](https://img.shields.io/badge/LeetCode-abitnav-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
@@ -31,14 +31,15 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 
 - **Google Cloud** — *Software Engineer (4.5+ years · Mountain View, CA & Hyderabad)*
   - **Cloud SQL Data Protection** & **Google Cloud Storage (Backup & Disaster Recovery):** Building immutable storage vaults, backup/restore pipelines, multi-region DR, and data protection control planes for managed databases.
-- **eAbhiSoft** — *Founder (2018 – 2021)*
-  - Founded and led a **50-developer engineering network** across IIT Dhanbad, IIT Kharagpur, IIT Kanpur, and IIT Delhi, helping early-stage startups ship production web, mobile, and backend products.
+- **[eAbhiSoft](https://abitnav.github.io/eAbhiSoft/)** — *Sole Founder (2018 – 2021)* ([Landing Page](https://abitnav.github.io/eAbhiSoft/) · [Repo](https://github.com/aBITnav/eAbhiSoft))
+  - Founded solo in college and scaled to a **50+ student developer network** across IIT Dhanbad, IIT Kharagpur, IIT Kanpur, IIT Delhi, and LPU — delivering websites, website-to-app builds (e.g., [BB Ki Vines Android App](https://github.com/aBITnav/BB)), startup prototypes, slides, and technical articles at **~50% profitability**, backed by an informal campus micro-finance / skill-repayment flywheel.
+  - **2020 Technical Pivot:** Recognizing in **2020** how **GPT-2** and pretrained transformer language models — combined with the structural impact of **COVID-19** — would reshape agency/content/prototyping work, I initiated an orderly offboarding of eAbhiSoft in 2020 and transitioned into **Instabase** to go deep into production language models and distributed NLP systems.
 - **IIT (ISM) Dhanbad** — *Teaching Assistant (2021 – 2022)*
   - Assisted courses in **Advanced Algorithms**, **Databases**, and **Artificial Intelligence**.
 - **Seekify** — *Backend Developer (2022)*
   - Core team of 3 owning the Spring backend: core APIs, job scheduling, activity dashboards, and user-generated content reporting.
 - **Instabase** — *Software Engineering Intern (2021)*
-  - Built distributed backend infrastructure and NLP/ML models for large-scale unstructured document understanding under strict SLAs.
+  - Worked hands-on with production **language models, transformer-based NLP, and distributed ML infrastructure** — designing document-understanding and structured-extraction pipelines serving millions of tasks across large clusters under strict SLAs.
 
 ---
 
@@ -67,6 +68,7 @@ Alongside core storage and database engineering, I work on bringing **AI into cl
 
 | Project | Highlights & Impact | Tech Stack |
 | :--- | :--- | :--- |
+| 🚀 [**eAbhiSoft — Startup Showcase**](https://abitnav.github.io/eAbhiSoft/) | Interactive Material Design 3 + Glassmorphism landing page documenting my 2018–2021 college startup (50+ student network, campus credit flywheel, 50% profitability, and the 2020 GPT-2 → Instabase pivot). ([Source](https://github.com/aBITnav/eAbhiSoft)) | HTML5, CSS3, JS, GitHub Pages |
 | 🛡️ [**DevSena — AI Accident Detection System**](https://github.com/aBITnav/DevSena) | Computer vision & ML pipeline for real-time road accident detection and emergency response. **Built as a working prototype and praised by the Government of Jharkhand.** | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/aBITnav/img2txt) | Built to help **underprivileged students who cannot afford a computer** learn to code and build tasks directly by writing code on paper and converting it via vision/OCR. | Python, Django, Computer Vision / OCR |
 | 🚗 [**Scheduling & Route Optimization**](https://github.com/aBITnav/Scheduling) | Data science optimization model for real-time cab pooling and fleet routing that minimizes travel distance and time. | Python, Pandas, Jupyter |

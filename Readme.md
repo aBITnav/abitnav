@@ -6,7 +6,7 @@
 
 *IIT (ISM) Dhanbad (B.Tech + M.Tech, Master's at 20) · Ex-Instabase · Founder, **[eAbhiSoft](https://github.com/eAbhiSoft)** (Est. 2018)*
 
-[![eAbhiSoft Org](https://img.shields.io/badge/eAbhiSoft-GitHub_Org_(17_Repos)-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eAbhiSoft)
+[![eAbhiSoft Org](https://img.shields.io/badge/eAbhiSoft-GitHub_Org_(13_Public_Repos)-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eAbhiSoft)
 [![License: EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-06b6d4?style=for-the-badge)](https://eabhisoft.github.io/eAbhiSoft/license.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
@@ -16,7 +16,7 @@
 [![Cosmos Space Sim](https://img.shields.io/badge/🌌_Cosmos_Space_Sim-Live_3D_Universe-b388eb?style=for-the-badge&logo=githubpages&logoColor=050810)](https://eabhisoft.github.io/cosmos-sim/)
 [![DjPython Audio AI](https://img.shields.io/badge/🎵_DjPython_v2.2-Audio_AI,_Forensics_&_RAG-fc6255?style=for-the-badge&logo=githubpages&logoColor=white)](https://eabhisoft.github.io/DjPython/)
 [![Air Games v3.0](https://img.shields.io/badge/✈️_Air_Games_v3.0-8_3D_+_8000_Pack_APK-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/eAbhiSoft/air-games/releases)
-[![AI Visual Reels](https://img.shields.io/badge/🎬_AI_Visual_Reels-77_Voiced_Swift_6_Sims-a855f7?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/eAbhiSoft/ai-visual-reels)
+[![AI Visual Reels](https://img.shields.io/badge/🎬_AI_Visual_Reels-77_Voiced_Swift_6_Sims-a855f7?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/aBITnav/ai-visual-reels)
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-804_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-915_Solved-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
@@ -35,17 +35,17 @@ I'm **Abhinav Jha** (online as **`abitnav`** and at Google as **`abhijha`**), a 
 
 In my day-to-day work on **Cloud SQL Data Protection** (and previously **Google Cloud Storage — Backup & Disaster Recovery**), I design and build **immutable storage** and **data protection** systems for managed cloud databases — focusing on backup and restore engines, retention and immutability guarantees, multi-region disaster recovery, and reliable control planes that keep production data safe and recoverable at scale.
 
-Outside work, I maintain **[eAbhiSoft](https://github.com/eAbhiSoft)** ([website](https://eabhisoft.github.io/eAbhiSoft/)) — founded in **2018** across software engineering, **EdTech video lecture production (including Kaysons and peer platforms)**, and mobile apps, with repositories spanning **2018–2026** across games (`air-games`), physics &amp; astrophysics simulators, audio forensics (`DjPython`), algorithms, and UI libraries.
+Outside work, I maintain **[eAbhiSoft](https://github.com/eAbhiSoft)** ([website](https://eabhisoft.github.io/eAbhiSoft/)) — founded in **2018** across software engineering contracts (**Ajir Technologies**), **EdTech video lecture production (Kaysons and peer platforms)**, and mobile apps, with **13 public repositories spanning 2018–2026** across games (`air-games`), physics &amp; astrophysics simulators, audio forensics (`DjPython`), and UI libraries.
 
 ---
 
-## 🏢 eAbhiSoft Organization (`github.com/eAbhiSoft` · 17 Repos, 2018–2026)
+## 🏢 eAbhiSoft Organization (`github.com/eAbhiSoft` · 13 Public Repos, 2018–2026)
 
 | Era | Repositories | Highlights |
 | :--- | :--- | :--- |
-| **2018–2019** | [`scientificCalculator`](https://github.com/eAbhiSoft/scientificCalculator) · [`BB`](https://github.com/eAbhiSoft/BB) · [`Loading`](https://github.com/eAbhiSoft/Loading) · [`flip`](https://github.com/eAbhiSoft/flip) · [`ADD`](https://github.com/eAbhiSoft/ADD) · [`img2txt`](https://github.com/eAbhiSoft/img2txt) · [`Scheduling`](https://github.com/eAbhiSoft/Scheduling) | Foundational web/Android builds (incl. BB Ki Vines app), EdTech video lectures (**Kaysons** & partners), Code on Paper OCR, and the UI studios later grown to **3,040+ components + 27 famous curves**. |
-| **2020–2021** | [`Algorithms`](https://github.com/eAbhiSoft/Algorithms) · [`GitSize`](https://github.com/eAbhiSoft/GitSize) · [`DjPython`](https://github.com/eAbhiSoft/DjPython) | C++17 handbook (17 GIFs), Chrome MV3 extension, and multi-format Python DSP / 8-pillar audio forensics / WebAudio Studio. |
-| **2026** | [`eAbhiSoft`](https://github.com/eAbhiSoft/eAbhiSoft) · [`physics-sim`](https://github.com/eAbhiSoft/physics-sim) · [`cosmos-sim`](https://github.com/eAbhiSoft/cosmos-sim) · [`ai-visual-lab`](https://github.com/eAbhiSoft/ai-visual-lab) · [`air-games`](https://github.com/eAbhiSoft/air-games) · [`cp-sync`](https://github.com/eAbhiSoft/cp-sync) | WebGL physics (Top 100 Irodov), J2000 cosmos simulator, 14-module AI visual lab, `eAbhiSoft Games` offline 3D Android arcade (~309 KB APK), 6-platform CP extractor, and unified **`EASL-1.0`** license hub. |
+| **2018–2019** | [`scientificCalculator`](https://github.com/eAbhiSoft/scientificCalculator) · [`BB`](https://github.com/eAbhiSoft/BB) · [`Loading`](https://github.com/eAbhiSoft/Loading) · [`flip`](https://github.com/eAbhiSoft/flip) · [`ADD`](https://github.com/eAbhiSoft/ADD) · [`img2txt`](https://github.com/eAbhiSoft/img2txt) · [`Scheduling`](https://github.com/eAbhiSoft/Scheduling) | Foundational web/Android builds (BB Ki Vines app), **Ajir Technologies** cab-pooling contract (`Scheduling`), EdTech video lectures (**Kaysons** & partners), Code on Paper OCR, and the UI studios later grown to **3,040+ components + 27 curves**. |
+| **2021** | [`DjPython`](https://github.com/eAbhiSoft/DjPython) | Multi-format Python DSP, 8-pillar audio forensics, offline diarization, Audio RAG, watermarking & 3-tab WebAudio Studio. |
+| **2026** | [`eAbhiSoft`](https://github.com/eAbhiSoft/eAbhiSoft) · [`physics-sim`](https://github.com/eAbhiSoft/physics-sim) · [`cosmos-sim`](https://github.com/eAbhiSoft/cosmos-sim) · [`ai-visual-lab`](https://github.com/eAbhiSoft/ai-visual-lab) · [`air-games`](https://github.com/eAbhiSoft/air-games) | WebGL physics (Top 100 Irodov), J2000 cosmos simulator, 14-module AI visual lab, `eAbhiSoft Games` offline 3D Android arcade (~309 KB APK), and unified **`EASL-1.0`** license hub. |
 
 ### Interactive WebGL Labs & Audio Studio *(Live on `eabhisoft.github.io`)*
 
@@ -61,9 +61,9 @@ Outside work, I maintain **[eAbhiSoft](https://github.com/eAbhiSoft)** ([website
 | Product | Highlights & Architecture | Live / Source |
 | :--- | :--- | :--- |
 | ✈️ [**`air-games` v3.0.0** *(`eAbhiSoft Games`)*](https://github.com/eAbhiSoft/air-games) | Flagship offline flight arcade (**~309 KB APK**): real-time procedural synth music & SFX, Pilot XP & difficulty modes, **8 true OpenGL ES 2.0 3D titles** (Ludo 3D, Monster Arena 3D), **76 flagship games (35 hotspot multiplayer)** + **8,000 pack variants**. | [**Download APK ↗**](https://github.com/eAbhiSoft/air-games/releases) · [Source](https://github.com/eAbhiSoft/air-games) |
-| 🎬 [**`ai-visual-reels`** *(Automated Video Media)*](https://github.com/eAbhiSoft/ai-visual-reels) | Zero-dependency macOS **Swift 6 + CoreGraphics + AVFoundation + Gemini TTS** rendering **77 voiced 1080×1920 H.264 Reels** (62 AI, Physics, CS & Math simulations + 15 flagship GitHub repo showcase reels). | [Source](https://github.com/eAbhiSoft/ai-visual-reels) · [Copyright](https://github.com/eAbhiSoft/ai-visual-reels/blob/main/COPYRIGHT.md) |
-| 📚 [**`Algorithms`**](https://github.com/eAbhiSoft/Algorithms) | Modern C++17 implementations of Segment Trees, Fenwick Trees (1D/2D), Binary Lifting, LCA, Bellman-Ford, Floyd-Warshall, KMP, Held-Karp TSP & more — paired with **17 custom dark-mode animated GIF walkthroughs** & smoke tests. | [Source](https://github.com/eAbhiSoft/Algorithms) |
-| 🔄 [**`cp-sync`**](https://github.com/eAbhiSoft/cp-sync) | Zero-dependency Python CLI & agentic workflow extracting accepted solutions across **6 online judges** with exact historical Git timestamp backdating, HTTP 429 exponential backoff, and self-hosted SVG stats. | [Source](https://github.com/eAbhiSoft/cp-sync) · [2,346 Archive](https://github.com/aBITnav/competitive-programming) |
+| 🎬 [**`ai-visual-reels`** *(Personal — Private)*](https://github.com/aBITnav/ai-visual-reels) | Zero-dependency macOS **Swift 6 + CoreGraphics + AVFoundation + Gemini TTS** rendering **77 voiced 1080×1920 H.264 Reels**. | [Source](https://github.com/aBITnav/ai-visual-reels) |
+| 📚 [**`Algorithms`** *(Personal — MIT)*](https://github.com/aBITnav/Algorithms) | Modern C++17 implementations of Segment Trees, Fenwick Trees (1D/2D), Binary Lifting, LCA, Bellman-Ford, Floyd-Warshall, KMP, Held-Karp TSP & more — paired with **17 custom dark-mode animated GIF walkthroughs** & smoke tests. | [Source](https://github.com/aBITnav/Algorithms) |
+| 🔄 [**`cp-sync`** *(Personal — MIT)*](https://github.com/aBITnav/cp-sync) | Zero-dependency Python CLI & agentic workflow extracting accepted solutions across **6 online judges** with exact historical Git timestamp backdating, HTTP 429 exponential backoff, and self-hosted SVG stats. | [Source](https://github.com/aBITnav/cp-sync) · [2,346 Archive](https://github.com/aBITnav/competitive-programming) |
 
 ### ✨ Live UI Design Inventories & Agentic Plug-and-Play Studios *(3,040+ Components)*
 
@@ -111,7 +111,7 @@ Building enterprise single-binary developer tooling, multi-TB migration & data e
 
 - 🎓 **Master's Degree at Age 20** — Completed B.Tech + M.Tech Dual Degree in Computer Science at **IIT (ISM) Dhanbad** early.
 - ⚡ **JEE Physics Top Scorer** · 🏅 **National Physics Olympiad Qualifier** · 📘 **I.E. Irodov — Fully Solved** ([Top 100 Animated Visualizers →](https://eabhisoft.github.io/physics-sim/#irodov-1)).
-- 💻 **ICPC & Competitive Programming (2,340+ Solved Across 6 Judges)** — **915 Codeforces** (max problem rating 2200), **804 LeetCode** (211E / 508M / 85H), **319 HackerRank** (6★ Problem Solving, 5★ C++ & Stats), **184 AtCoder**, **86 HackerEarth**, and **CodeChef** — archived with exact historical timestamps via [`cp-sync`](https://github.com/eAbhiSoft/cp-sync).
+- 💻 **ICPC & Competitive Programming (2,340+ Solved Across 6 Judges)** — **915 Codeforces** (max problem rating 2200), **804 LeetCode** (211E / 508M / 85H), **319 HackerRank** (6★ Problem Solving, 5★ C++ & Stats), **184 AtCoder**, **86 HackerEarth**, and **CodeChef** — archived with exact historical timestamps via [`cp-sync`](https://github.com/aBITnav/cp-sync).
 
 ---
 
@@ -121,8 +121,8 @@ Building enterprise single-binary developer tooling, multi-TB migration & data e
 | :--- | :--- | :--- |
 | 🛡️ [**DevSena — AI Accident Detection**](https://github.com/aBITnav/DevSena) | Real-time road accident detection & emergency response prototype — **praised by the Government of Jharkhand**. | Python, OpenCV, Java, ML |
 | 📝 [**Code on Paper**](https://github.com/eAbhiSoft/img2txt) | Helps **underprivileged students without computers** write code on paper and run it via vision/OCR. | Python, Django, OCR |
-| 🚗 [**Scheduling & Route Optimization**](https://github.com/eAbhiSoft/Scheduling) | Optimization model for real-time cab pooling & fleet routing minimizing distance and time. | Python, Pandas, Jupyter |
-| 📦 [**GitSize — Chrome Extension**](https://github.com/eAbhiSoft/GitSize) | Manifest V3 extension showing repo size, language, stars & shallow-clone commands on GitHub. | JavaScript, Chrome MV3 |
+| 🚗 [**Scheduling & Route Optimization** *(`eAbhiSoft` · Ajir Technologies)*](https://github.com/eAbhiSoft/Scheduling) | Cab-pooling & fleet routing optimization model delivered for **Ajir Technologies (2019)** — includes zero-dep CLI, `--compare-fleet` & interactive SVG/HTML route map. | Python, Haversine, Jupyter |
+| 📦 [**GitSize — Chrome Extension**](https://github.com/aBITnav/GitSize) | Manifest V3 extension showing repo size, language, stars & shallow-clone commands on GitHub. | JavaScript, Chrome MV3 |
 
 ---
 

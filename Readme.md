@@ -6,25 +6,15 @@
 
 *IIT (ISM) Dhanbad (B.Tech + M.Tech, Master's at 20) · Ex-Instabase · Founder, **[eAbhiSoft](https://github.com/eAbhiSoft)** (Est. 2018)*
 
-[![eAbhiSoft Org](https://img.shields.io/badge/eAbhiSoft-GitHub_Org_(13_Public_Repos)-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eAbhiSoft)
-[![License: EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-06b6d4?style=for-the-badge)](https://eabhisoft.github.io/eAbhiSoft/license.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
+[![eAbhiSoft Org](https://img.shields.io/badge/eAbhiSoft-13_Public_Repos-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/eAbhiSoft)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abitnav-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abitnav)
+[![Email](https://img.shields.io/badge/Email-abhinav98jha-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:abhinav98jha@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-804-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-915-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
+[![AtCoder](https://img.shields.io/badge/AtCoder-184-222222?style=flat-square)](https://atcoder.jp/users/abitnav)
+[![HackerRank](https://img.shields.io/badge/HackerRank-6★-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/aBITnav)
 
-[![AI Visual Lab](https://img.shields.io/badge/🧠_AI_Visual_Lab-Live_WebGL_Demo-58c4dd?style=for-the-badge&logo=githubpages&logoColor=050810)](https://eabhisoft.github.io/ai-visual-lab/)
-[![3D Physics Lab](https://img.shields.io/badge/⚛️_3D_Physics_Lab-Live_+_Top_100_Irodov-f0c419?style=for-the-badge&logo=githubpages&logoColor=050810)](https://eabhisoft.github.io/physics-sim/)
-[![Cosmos Space Sim](https://img.shields.io/badge/🌌_Cosmos_Space_Sim-Live_3D_Universe-b388eb?style=for-the-badge&logo=githubpages&logoColor=050810)](https://eabhisoft.github.io/cosmos-sim/)
-[![DjPython Audio AI](https://img.shields.io/badge/🎵_DjPython_v2.2-Audio_AI,_Forensics_&_RAG-fc6255?style=for-the-badge&logo=githubpages&logoColor=white)](https://eabhisoft.github.io/DjPython/)
-[![Air Games v3.0](https://img.shields.io/badge/✈️_Air_Games_v3.0-8_3D_+_8000_Pack_APK-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/eAbhiSoft/air-games/releases)
-[![AI Visual Reels](https://img.shields.io/badge/🎬_AI_Visual_Reels-77_Voiced_Swift_6_Sims-a855f7?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/aBITnav/ai-visual-reels)
-[![OS Lab](https://img.shields.io/badge/🖥️_OS_Lab-C++17_Kernel_+_Visual_Lab-38bdf8?style=for-the-badge&logo=githubpages&logoColor=050811)](https://abitnav.github.io/os-lab/)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-804_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/abitnav/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-915_Solved-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abitnav)
-[![HackerRank](https://img.shields.io/badge/HackerRank-6★_Problem_Solving-00EA64?style=flat-square&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/aBITnav)
-[![HackerEarth](https://img.shields.io/badge/HackerEarth-abitnav-2C3454?style=flat-square&logo=hackerearth&logoColor=white)](https://www.hackerearth.com/@abitnav/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-abitnav-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/abitnav)
-[![AtCoder](https://img.shields.io/badge/AtCoder-184_Solved-222222?style=flat-square)](https://atcoder.jp/users/abitnav)
+**[OS Lab](https://abitnav.github.io/os-lab/)** · **[csql-data Docs](https://abitnav.github.io/csql-data/)** · **[DjPython Studio](https://eabhisoft.github.io/DjPython/)** · **[AI Visual Lab](https://eabhisoft.github.io/ai-visual-lab/)** · **[Physics Sim](https://eabhisoft.github.io/physics-sim/)** · **[Cosmos Sim](https://eabhisoft.github.io/cosmos-sim/)** · **[Air Games APK](https://github.com/eAbhiSoft/air-games/releases)**
 
 </div>
 
